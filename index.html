@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чемпионат летающей робототехники</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Чемпионат летающей робототехники</h1>
+            <p>Система записи на полеты</p>
+        </header>
+        
+        <section class="timer-section">
+            <h2>Время до начала следующего сеанса</h2>
+            <div id="timer" class="timer">--:--:--</div>
+        </section>
+        
+        <section class="registration-section">
+            <h2>Запись на полеты</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="workplace">Рабочее место:</label>
+                    <input type="text" id="workplace" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Длительность полета:</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="flightDuration" value="8" checked> 8 минут
+                        </label>
+                        <label>
+                            <input type="radio" name="flightDuration" value="12"> 12 минут
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit">Записаться</button>
+            </form>
+        </section>
+        
+        <section class="queue-section">
+            <h2>Очередь на полеты</h2>
+            <table id="queue-table">
+                <thead>
+                    <tr>
+                        <th>Место в очереди</th>
+                        <th>Имя</th>
+                        <th>Рабочее место</th>
+                        <th>Длительность полета</th>
+                        <th>Время записи</th>
+                        <th>Статус</th>
+                    </tr>
+                </thead>
+                <tbody id="queue-body">
+                    <!-- Записи будут добавляться динамически -->
+                </tbody>
+            </table>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
